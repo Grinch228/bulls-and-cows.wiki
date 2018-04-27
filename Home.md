@@ -1,1 +1,1 @@
-Welcome to the bulls-and-cows wiki!
+A WIKI OF THE GAME "BULLS AND COWS"![](https://yandex.ru/images/search?text=BULLS%20AND%20COWS&img_url=https%3A%2F%2Fappsftw.com%2Fim%2Fis3.mzstatic.com%2Fimage%2Fthumb%2FPurple%2Fv4%2Ff8%2F5f%2Fc6%2Ff85fc65a-e943-d31d-eaf2-b66b5d02c5c8%2Fsource%2F512x512bb.jpg&pos=2&rpt=simage)
